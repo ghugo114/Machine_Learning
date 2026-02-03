@@ -1,0 +1,56 @@
+
+La base de datos de algo más de 1000 diferentes quesos de todo el mundo
+con 30 columnas de datos como por ejemplo:
+
+nr  milk                        type  ...                 flavor              aroma
+0    cow                   semi-soft  ...                  sweet            buttery
+1  sheep          semi-hard, artisan  ...          burnt caramel           lanoline
+2    cow                   semi-hard  ...                    NaN           aromatic
+3    cow  semi-soft, artisan, brined  ...  acidic, milky, smooth  barnyardy, earthy
+4    cow               soft, artisan  ...          fruity, nutty  perfumed, pungent
+
+Agrupando según tipo, textura, color y leche(vaca,oveja,etc...)
+contando cuantos en cada tipo es inmediato utilizando "pandas" en Python.
+---------------------------------------------------------------------------------------
+type                        texture
+----------------------------------------------------------------------------------------
+artisan                           5  brittle                                         1
+firm                              6  brittle, close, creamy, crumbly, flaky          1
+firm, artisan                    14  brittle, compact, dry, grainy                   1
+firm, artisan, blue-veined        1  brittle, creamy, crumbly, firm, open, supple    1
+firm, artisan, brined             1  brittle, creamy, crumbly, firm, smooth          1
+                                 ..                                                 ..
+soft, semi-soft, brined           1  soft, supple                                    1
+soft, semi-soft, organic          1  soft-ripened                                    7
+soft, semi-soft, soft-ripened     1  spreadable                                      1
+soft, soft-ripened               51  springy, stringy, supple                        1
+soft, whey                        2  supple                                          3
+----------------------------------------------------------------------------------------                                                                                        
+color                       milk
+---------------------------------------------------------------------------------------
+blue                19      buffalo                              4
+blue-grey            2      buffalo, cow                         5
+brown                8      buffalo, cow, sheep                  1
+brownish yellow     11      camel                                1
+cream               86      cow                                696
+golden orange        6      cow, goat                           25
+golden yellow       28      cow, goat, sheep                    21
+green                6      cow, goat, sheep, water buffalo      2
+ivory              143      cow, goat, water buffalo             2
+orange              21      cow, sheep                          21
+pale white           8      cow, water buffalo                   3
+pale yellow        270      cow, yak                             1
+pink and white       2      donkey                               1
+red                  2      goat                               195
+straw               43      goat, sheep                         21
+white              281      goat, yak                            1
+yellow             109      moose                                1
+                            plant-based                          6
+                            sheep                              128
+                            water buffalo                       14
+                            yak                                  2
+---------------------------------------------------------------------------------------
+Esto en realción a las posiblilidades de muestreo de datos como los que son cotidianos en planillas 
+similares de registro de un tambo. 
+Luego es implementable Machine-Learning para un análisis (IA) predictivo de variables de interés. 
+
